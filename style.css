@@ -1,0 +1,57 @@
+
+.img-design {
+    background-color: cadetblue;
+    padding: 5px 5px 5px 5px;
+    border: 2px solid red;
+    border-radius: 0px;
+    border-radius: 100%;
+    width: 184px;
+    height: 188px;
+    /* opacity:0.8; */
+    animation-name: img_design;
+    animation-direction:alternate;
+    animation-duration:0.5s;
+    animation-iteration-count:infinite;
+    margin-top:20px;
+    /* transition:all 1s; */
+}
+
+@keyframes img_design{
+    from{
+        border-radius:0%;
+    }
+    to{
+        border-radius:100%;
+    }
+}
+
+.col-lg-5{
+    background-color: yellow;
+    padding: 8px;
+    animation-name:col_design;
+    animation-direction:alternate;
+    animation-duration:1s;
+    animation-iteration-count: infinite;
+    height:250px;
+    width: 240px;
+}
+
+@keyframes col_design{
+    from{
+        border-radius:0%;
+    }
+    to{
+        border-radius:100%;
+    }
+
+}
+.design-row{
+    padding:5px;
+}
+/* .design-container{
+    text-align: center;
+    justify-content: center;
+    width: 100%;
+    margin-left: 94px;
+} */
+             
